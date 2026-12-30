@@ -1,4 +1,4 @@
-import { definePlugin } from "@mailflare/plugin-sdk";
+import { definePlugin } from "@genius/workspace-plugin-sdk";
 
 const REQUIRED = ["IMAP_HOST", "IMAP_USER", "IMAP_PASSWORD"];
 

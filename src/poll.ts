@@ -1,5 +1,5 @@
-import type { MailHost } from "@mailflare/plugin-sdk/mail";
-import { getEmailAddressList } from "@mailflare/plugin-sdk/mail";
+import type { MailHost } from "@genius/workspace-plugin-sdk/mail";
+import { getEmailAddressList } from "@genius/workspace-plugin-sdk/mail";
 import { examine, MAX_MESSAGE_BYTES, openImap, type ImapConfig, type ImapSession } from "./client";
 import { listFolders } from "./folders";
 import { uploadSentCopies } from "./outbox";

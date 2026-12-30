@@ -21,7 +21,7 @@
 		"repository": "coworkinc/plugin-email-imap"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*"
+		"@genius/workspace-plugin-sdk": "*"
 	},
 	"license": "MIT"
 }

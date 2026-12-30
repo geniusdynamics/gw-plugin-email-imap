@@ -1,4 +1,4 @@
-import type { MailFolderRole } from "@mailflare/plugin-sdk/mail";
+import type { MailFolderRole } from "@genius/workspace-plugin-sdk/mail";
 import type { ImapSession } from "./client";
 
 export type ImapFolder = { path: string; name: string; role: MailFolderRole };

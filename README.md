@@ -1,11 +1,15 @@
 # plugin-email-imap
 
-IMAP: a [Mailflare](https://github.com/coworkinc/mailflare) plugin.
+IMAP: a [Gen Workspace](https://github.com/geniusdynamics/gen-workspace) plugin.
 
-List it in Mailflare's `mailflare.config.json`; the build downloads it:
+For builds that use the verified Workspace source lock, select `email-imap` in `mailflare.config.json` at the version in that build's lock. Example for a build that locks 1.0.2:
 
 ```json
 { "plugins": { "email-imap": "1.0.2" } }
 ```
 
-To work on it, clone this repository into `extensions/plugin-email-imap` of a Mailflare checkout (a folder with `.git` is never replaced). Tests run from Mailflare's folder with `npm test`.
+The [Gen Workspace Extensions catalog](https://github.com/geniusdynamics/gen-workspace-extensions) lists the reviewed source commit. Older tag-based builds still use their configured release sources; these snapshots have no release tags.
+
+This source uses the private, host-provided `@genius/workspace-plugin-sdk`. Build it with a Gen Workspace checkout that supports that name. Older hosts that only resolve `@mailflare/plugin-sdk` need a compatible earlier snapshot. The SDK is bundled with the host.
+
+Develop in this repository. For integration tests, use an isolated Gen Workspace checkout with a reviewed source lock matching the candidate commit and tree; a clone at `extensions/plugin-email-imap` cannot override a locked starter.

@@ -1,5 +1,5 @@
-import type { MailHost, OutboundProviderMessage } from "@mailflare/plugin-sdk/mail";
-import { buildMime } from "@mailflare/plugin-sdk/mime";
+import type { MailHost, OutboundProviderMessage } from "@genius/workspace-plugin-sdk/mail";
+import { buildMime } from "@genius/workspace-plugin-sdk/mime";
 import { examine, quote, type ImapSession } from "./client";
 import { listFolders } from "./folders";
 

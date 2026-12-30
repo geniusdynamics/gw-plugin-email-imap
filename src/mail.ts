@@ -1,4 +1,4 @@
-import { defineMailConnector, type MailHost } from "@mailflare/plugin-sdk/mail";
+import { defineMailConnector, type MailHost } from "@genius/workspace-plugin-sdk/mail";
 import { openImap, type ImapConfig, type ImapSecurity } from "./client";
 import { queueSentCopy } from "./outbox";
 import { pollImap } from "./poll";

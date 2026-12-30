@@ -1,4 +1,4 @@
-import type { MailSocket } from "@mailflare/plugin-sdk/mail";
+import type { MailSocket } from "@genius/workspace-plugin-sdk/mail";
 
 const TIMEOUT_MS = 60_000;
 const MAX_LINE = 1024 * 1024;
